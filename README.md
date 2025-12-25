@@ -10,3 +10,4 @@ Kullanıcılar gelir ve giderleri kolayca ekleyebilir, program otomatik olarak *
 - Anlık kâr/zarar hesaplama
 - Python ile masaüstü uyumlu çalışma
  
+güncellemeler yakında yayınlanacak...
